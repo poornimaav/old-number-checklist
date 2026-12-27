@@ -51,7 +51,7 @@ If you change the code, test your own copy. In this folder, run the command belo
 python -m http.server
 ```
 
-All messages in the tests are made up.
+All messages in the tests are made up. The test files follow the app's published format. A backup made by the app itself hasn't been tried yet.
 
 The rules were also scored on 8,521 different messages from a [public set of labelled Indian texts](https://huggingface.co/datasets/gandharvbakshi/SMS-dataset-sample-10k), part real and part synthetic. Leaving out messages marked as scams or delivery codes:
 
