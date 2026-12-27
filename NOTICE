@@ -1,0 +1,11 @@
+senders.js is made from the Indian sender list published by Clear SMS
+(https://github.com/itsluminous/ClearSMS), copyright the Clear SMS contributors,
+licensed under the Apache License 2.0. A copy is in licenses/Apache-2.0.txt.
+
+Changes: only well-known companies were kept, a few codes were added, codes that did not look like the
+company's name were removed, and names and groups were rewritten.
+See tools/make_senders.py.
+
+The Poppins font files in fonts/ are copyright 2020 The Poppins Project Authors
+(https://github.com/itfoundry/Poppins), licensed under the SIL Open Font License 1.1.
+A copy is in licenses/OFL-Poppins.txt.

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- This rule makes the browser block every network request from this page. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; font-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Old number checklist</title>
+<meta name="description" content="Changing your phone number? See which banks, apps and services text your old one, from a backup of your messages. Nothing leaves your device.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23123c2e'/%3E%3Cpath d='M9 16.5l5 5 9.5-11' fill='none' stroke='%23f7b32b' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="top">
+    <span class="brand">Old number checklist</span>
+    <button type="button" id="again" class="link" hidden>Open another</button>
+  </div>
+
+  <section id="start">
+    <div class="hero">
+      <div class="pitch">
+        <h1>New number,<br>same accounts.</h1>
+        <p class="lead">Your old texts know which banks, apps and services have your number. See them all in one list, and tick them off as you update each one.</p>
+        <div class="actions">
+          <label id="drop" for="pick">
+            <input type="file" id="pick" multiple accept=".xml,text/xml,application/xml">
+            <span>Choose your backup file</span>
+          </label>
+          <button type="button" id="try" class="link">Try it with made-up messages</button>
+        </div>
+      </div>
+      <svg class="art" viewBox="0 0 420 400" aria-hidden="true">
+        <circle cx="214" cy="206" r="168" class="a-disc"/>
+        <g transform="rotate(-9 210 210)">
+          <path class="a-sim" d="M142 92h92a16 16 0 0 1 11.500 4.900l49 50.500a16 16 0 0 1 4.500 11.100V312a18 18 0 0 1-18 18H142a18 18 0 0 1-18-18V110a18 18 0 0 1 18-18z"/>
+          <rect class="a-chip" x="160" y="196" width="102" height="92" rx="16"/>
+          <path class="a-line" d="M160 227h32M160 257h32M230 227h32M230 257h32M192 196v92M230 196v92M192 242h38"/>
+        </g>
+        <g transform="translate(-14 58)">
+          <path class="a-paper" d="M40 60h146a18 18 0 0 1 18 18v32a18 18 0 0 1-18 18H62l-22 18v-18a18 18 0 0 1-18-18V78a18 18 0 0 1 18-18z"/>
+          <path class="a-ink" d="M44 84h62M44 104h96"/><circle class="a-ok" cx="176" cy="94" r="13"/><path class="a-tick" d="M170 94.500l4.500 4.500 8-9"/>
+        </g>
+        <g transform="translate(8 50)">
+          <path class="a-paper" d="M262 152h118a18 18 0 0 1 18 18v32a18 18 0 0 1-18 18v18l-22-18h-96a18 18 0 0 1-18-18v-32a18 18 0 0 1 18-18z"/>
+          <path class="a-ink" d="M266 176h42M266 196h64"/><circle class="a-ok" cx="370" cy="186" r="13"/><path class="a-tick" d="M364 186.500l4.500 4.500 8-9"/>
+        </g>
+        <g transform="translate(14 14)">
+          <path class="a-paper" d="M58 292h132a18 18 0 0 1 18 18v32a18 18 0 0 1-18 18H80l-22 18v-18a18 18 0 0 1-18-18v-32a18 18 0 0 1 18-18z"/>
+          <path class="a-ink" d="M62 316h48M62 336h78"/><circle class="a-ring" cx="180" cy="326" r="12"/>
+        </g>
+      </svg>
+    </div>
+
+    <p class="private"><strong>Your messages never leave this device.</strong> The page is blocked from sending anything anywhere, and it works offline.</p>
+
+    <ol class="steps">
+      <li><h2>Back up your texts</h2><p>On your Android phone, use the app SMS Backup &amp; Restore by SyncTech. You can leave out calls and pictures.</p></li>
+      <li><h2>Open the backup here</h2><p>On the same phone, or on a computer. Look for the .xml file whose name starts with “sms”.</p></li>
+      <li><h2>Update each place</h2><p>Do it while the old SIM still works. Then delete the backup, because it holds all your messages.</p></li>
+    </ol>
+  </section>
+
+  <p id="status" role="status"></p>
+  <section id="results" aria-label="Your checklist" hidden></section>
+
+  <footer>
+    <p>This list can’t be complete. It misses services that never texted you, and messages you deleted. Company names come from sender codes and can be wrong, so check before you act.</p>
+  </footer>
+</main>
+<noscript><p class="private">This page needs JavaScript to read your backup.</p></noscript>
+<script src="senders.js"></script>
+<script src="reader.js"></script>
+<script src="rules.js"></script>
+<script src="sample.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

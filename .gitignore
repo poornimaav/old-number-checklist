@@ -1,0 +1,4 @@
+# Real message backups must never be committed
+*.xml
+*.zip
+__pycache__/
